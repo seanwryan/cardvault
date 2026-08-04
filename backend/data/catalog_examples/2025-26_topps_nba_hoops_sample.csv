@@ -1,0 +1,11 @@
+sport,season,year,manufacturer,product_name,release_name,card_number,player_name,team,subset,parallel,rookie_card,autograph,memorabilia,variation,notes,source_name,source_url,source_date,source_record_id
+basketball,2025-26,2025,Topps,NBA Hoops,2025-26 Topps NBA Hoops,148,Mitchell Robinson,New York Knicks,,,false,false,false,,,CardVault Dev Sample,,,sample-hoops-148
+basketball,2025-26,2025,Topps,NBA Hoops,2025-26 Topps NBA Hoops,1,Jalen Brunson,New York Knicks,,,false,false,false,,,CardVault Dev Sample,,,sample-hoops-1
+basketball,2025-26,2025,Topps,NBA Hoops,2025-26 Topps NBA Hoops,12,Jayson Tatum,Boston Celtics,,,false,false,false,,,CardVault Dev Sample,,,sample-hoops-12
+basketball,2025-26,2025,Topps,NBA Hoops,2025-26 Topps NBA Hoops,23,LeBron James,Los Angeles Lakers,,,false,false,false,,,CardVault Dev Sample,,,sample-hoops-23
+basketball,2025-26,2025,Topps,NBA Hoops,2025-26 Topps NBA Hoops,30,Stephen Curry,Golden State Warriors,,,false,false,false,,,CardVault Dev Sample,,,sample-hoops-30
+basketball,2025-26,2025,Topps,NBA Hoops,2025-26 Topps NBA Hoops,34,Giannis Antetokounmpo,Milwaukee Bucks,,,false,false,false,,,CardVault Dev Sample,,,sample-hoops-34
+basketball,2025-26,2025,Topps,NBA Hoops,2025-26 Topps NBA Hoops,45,Donovan Mitchell,Cleveland Cavaliers,,,false,false,false,,,CardVault Dev Sample,,,sample-hoops-45
+basketball,2025-26,2025,Topps,NBA Hoops,2025-26 Topps NBA Hoops,77,Luka Doncic,Dallas Mavericks,,,false,false,false,,,CardVault Dev Sample,,,sample-hoops-77
+basketball,2025-26,2025,Topps,NBA Hoops,2025-26 Topps NBA Hoops,101,Paolo Banchero,Orlando Magic,,,true,false,false,,,CardVault Dev Sample,,,sample-hoops-101
+basketball,2025-26,2025,Topps,NBA Hoops,2025-26 Topps NBA Hoops,120,Victor Wembanyama,San Antonio Spurs,Base,Teal Explosion,false,false,false,,,CardVault Dev Sample,,,sample-hoops-120

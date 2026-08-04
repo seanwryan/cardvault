@@ -1,0 +1,11 @@
+# Synthetic inventory CSV shape example (NOT real collection data)
+#
+# This file documents the kind of columns CardVault can store for owned cards.
+# Player names below are obviously fictional. Do not treat this as an import
+# template for production inventory (inventory CSV import is not implemented).
+#
+# Safe to publish.
+
+player_name,year,manufacturer,set_name,card_number,sport,quantity,condition,notes
+Alex Example,2024,Example Brand,Demo Baseball,1,baseball,1,Near Mint,synthetic-demo-row
+Jordan Sample,2024,Example Brand,Demo Basketball,12,basketball,2,Excellent,synthetic-demo-row

@@ -1,0 +1,3 @@
+# Placeholder so the checklist upload directory exists in a clean clone.
+# Uploaded XLSX/CSV checklists and sidecar JSON are gitignored.
+# Do not commit personal or proprietary checklist uploads.

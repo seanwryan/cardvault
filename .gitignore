@@ -1,0 +1,123 @@
+# CardVault — root ignore rules for safe public publication.
+# Personal databases, credentials, uploads, imports, and runtime caches must never be committed.
+
+# --- Environment & secrets ---
+.env
+.env.*
+!.env.example
+!**/.env.example
+*.pem
+*.key
+*credentials*.json
+*secrets*.json
+.secrets/
+
+# --- Python ---
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+*.cover
+.tox/
+.nox/
+.cache/
+
+# --- Node / frontend ---
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+**/.vite/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# --- SQLite & local databases ---
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+*.dump
+*.sql.bak
+*backup*.db
+*copy*.db
+
+# --- Provider / runtime state (lives in DB, but also exclude any file dumps) ---
+backend/data/provider_cache/
+backend/data/api_usage/
+*.cache.json
+
+# --- User uploads & personal imports (keep folder placeholders only) ---
+# Ignore all contents recursively; re-include only .gitkeep placeholders.
+# Negating a nested path requires un-ignoring each parent directory first.
+backend/data/uploads/**
+!backend/data/uploads/
+!backend/data/uploads/.gitkeep
+!backend/data/uploads/cards/
+!backend/data/uploads/cards/.gitkeep
+backend/data/uploads/cards/**
+!backend/data/uploads/cards/.gitkeep
+
+backend/data/checklist_uploads/**
+!backend/data/checklist_uploads/
+!backend/data/checklist_uploads/.gitkeep
+
+# Local recognition learning from personal checklists
+backend/data/recognition_patterns.json
+
+# Personal exports / scratch imports outside intentional samples
+backend/data/exports/
+backend/data/imports/
+**/personal/
+**/private/
+
+# Keep intentional public samples
+!backend/data/catalog_examples/
+!backend/data/catalog_examples/**
+
+# --- Logs & temp ---
+logs/
+*.log
+tmp/
+temp/
+*.tmp
+*.temp
+*.swp
+*~
+
+# --- OS / IDE ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.code-workspace
+
+# --- Third-party checklist fixtures kept locally but not published ---
+# Redistribution terms for manufacturer checklists are unclear; use synthetic fixtures instead.
+backend/tests/fixtures/2025-26-Topps-NBA-Hoops-Basketball-Checklist.xlsx
+backend/tests/fixtures/2025-26-Topps-NBA-Hoops-Master-Card-List.txt
+
+# --- Test / tooling noise ---
+backend/.pytest_cache/
+frontend/coverage/
